@@ -1,0 +1,33 @@
+class Animal{
+    String name="Animal";
+    Animal(){
+        System.out.println("Animal constructor called");
+    }
+    void sound(){
+        System.out.println("Animal makes a sound.");
+    }
+    final void sleep(){
+        System.out.println("Animal is sleeping...");
+    }
+}
+class Dog extends Animal{
+    String name="Dog";
+    Dog(){
+        System.out.println("Dog constructor called");
+    }
+    void printNames(){
+        System.out.println("Parent name: "+super.name);
+        System.out.println("Child name: "+name);
+    }
+    void sound(){
+        System.out.println("Dog barks");
+    }
+}
+public class TestInheritance{
+    public static void main(String[] args){
+        Dog d=new Dog();
+        d.printNames();
+        d.sound();
+        d.sleep();
+    }
+}
